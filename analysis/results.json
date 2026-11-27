@@ -1,0 +1,642 @@
+{
+ "closed_runs": [
+  {
+   "printed": "2026-10-30 18:04",
+   "page": "3c435602",
+   "folder": "?",
+   "stage": "ранние версии (до v33)",
+   "q_zero": 22,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 10.249
+  },
+  {
+   "printed": "2026-10-30 22:48",
+   "page": "3e2be131",
+   "folder": "?",
+   "stage": "ранние версии (до v33)",
+   "q_zero": 25,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 8.743
+  },
+  {
+   "printed": "2026-11-03 19:40",
+   "page": "fd6815f2",
+   "folder": "?",
+   "stage": "ранние версии (до v33)",
+   "q_zero": 25,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 8.817
+  },
+  {
+   "printed": "2026-11-03 22:44",
+   "page": "6d2608de",
+   "folder": "?",
+   "stage": "ранние версии (до v33)",
+   "q_zero": 18,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 13.517
+  },
+  {
+   "printed": "2026-11-04 15:13",
+   "page": "5be3f2c8",
+   "folder": "?",
+   "stage": "ранние версии (до v33)",
+   "q_zero": 11,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 17.092
+  },
+  {
+   "printed": "2026-11-04 19:49",
+   "page": "99ed83ff",
+   "folder": "?",
+   "stage": "ранние версии (до v33)",
+   "q_zero": 11,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 17.358
+  },
+  {
+   "printed": "2026-11-04 22:38",
+   "page": "478ff2ff",
+   "folder": "?",
+   "stage": "ранние версии (до v33)",
+   "q_zero": 10,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 17.882
+  },
+  {
+   "printed": "2026-11-05 22:22",
+   "page": "15fba072",
+   "folder": "runs_v33_closed1",
+   "stage": "v33",
+   "q_zero": 8,
+   "false_positive": 3,
+   "false_negative": 5,
+   "total": 19.029
+  },
+  {
+   "printed": "2026-11-06 00:18",
+   "page": "68666e3f",
+   "folder": "runs_v33_closed2",
+   "stage": "v33",
+   "q_zero": 35,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 2.796
+  },
+  {
+   "printed": "2026-11-06 01:30",
+   "page": "ff5f59ba",
+   "folder": "runs_v33_closed3",
+   "stage": "v33",
+   "q_zero": 5,
+   "false_positive": 2,
+   "false_negative": 3,
+   "total": 20.851
+  },
+  {
+   "printed": "2026-11-06 19:27",
+   "page": "2c34fb78",
+   "folder": "runs_v33_closed4",
+   "stage": "v33",
+   "q_zero": 4,
+   "false_positive": 0,
+   "false_negative": 4,
+   "total": 21.231
+  },
+  {
+   "printed": "2026-11-06 20:34",
+   "page": "d217f3c0",
+   "folder": "runs_v33_closed5",
+   "stage": "v33",
+   "q_zero": 3,
+   "false_positive": 1,
+   "false_negative": 2,
+   "total": 22.186
+  },
+  {
+   "printed": "2026-11-06 21:41",
+   "page": "3e07f7e0",
+   "folder": "runs_v33_closed6",
+   "stage": "v33",
+   "q_zero": 3,
+   "false_positive": 1,
+   "false_negative": 2,
+   "total": 21.819
+  },
+  {
+   "printed": "2026-11-06 23:15",
+   "page": "15cc1eac",
+   "folder": "runs_v33_closed7",
+   "stage": "v33",
+   "q_zero": 3,
+   "false_positive": 1,
+   "false_negative": 2,
+   "total": 22.023
+  },
+  {
+   "printed": "2026-11-08 13:25",
+   "page": "1f4d25e2",
+   "folder": "runs_v33_closed8",
+   "stage": "v33",
+   "q_zero": 1,
+   "false_positive": 0,
+   "false_negative": 1,
+   "total": 23.287
+  },
+  {
+   "printed": "2026-11-08 17:37",
+   "page": "174f56d5",
+   "folder": "runs_v33_closed9",
+   "stage": "v33",
+   "q_zero": 1,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 23.352
+  },
+  {
+   "printed": "2026-11-08 21:26",
+   "page": "5bffc835",
+   "folder": "runs_v33_closed10",
+   "stage": "v33",
+   "q_zero": 2,
+   "false_positive": 1,
+   "false_negative": 1,
+   "total": 22.528
+  },
+  {
+   "printed": "2026-11-12 13:31",
+   "page": "a8cab115",
+   "folder": "runs_v33_closed11",
+   "stage": "v33",
+   "q_zero": 1,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 23.22
+  },
+  {
+   "printed": "2026-11-12 18:26",
+   "page": "3c987918",
+   "folder": "runs_toggle1",
+   "stage": "v33 + отчет/пивоты",
+   "q_zero": 2,
+   "false_positive": 1,
+   "false_negative": 1,
+   "total": 21.964
+  },
+  {
+   "printed": "2026-11-12 20:28",
+   "page": "436a0315",
+   "folder": "runs_toggle2",
+   "stage": "v33 + отчет/пивоты",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 22.947
+  },
+  {
+   "printed": "2026-11-12 21:18",
+   "page": "2bbc9775",
+   "folder": "runs_toggle3",
+   "stage": "v33 + отчет/пивоты",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 22.997
+  },
+  {
+   "printed": "2026-11-13 21:43",
+   "page": "5d34dd3f",
+   "folder": "runs_cite1",
+   "stage": "v33 + отчет/пивоты",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 23.72
+  },
+  {
+   "printed": "2026-11-16 09:36",
+   "page": "c78d0db0",
+   "folder": "runs_closed_gen1",
+   "stage": "v33 + отчет/пивоты",
+   "q_zero": 2,
+   "false_positive": 0,
+   "false_negative": 2,
+   "total": 22.519
+  },
+  {
+   "printed": "2026-11-16 14:33",
+   "page": "c61cfe3d",
+   "folder": "runs_pivot1",
+   "stage": "v33 + отчет/пивоты",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 23.718
+  },
+  {
+   "printed": "2026-11-16 15:26",
+   "page": "4b346b0f",
+   "folder": "runs_pivot2",
+   "stage": "v33 + отчет/пивоты",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 23.853
+  },
+  {
+   "printed": "2026-11-16 16:52",
+   "page": "d21a8e54",
+   "folder": "runs_pivot3",
+   "stage": "v33 + отчет/пивоты",
+   "q_zero": 1,
+   "false_positive": 0,
+   "false_negative": 1,
+   "total": 23.105
+  },
+  {
+   "printed": "2026-11-16 19:43",
+   "page": "358e9f26",
+   "folder": "runs_cprobe1",
+   "stage": "census-зонды",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 21.826
+  },
+  {
+   "printed": "2026-11-16 20:40",
+   "page": "e8d8f5b2",
+   "folder": "runs_cprobe2",
+   "stage": "census-зонды",
+   "q_zero": 2,
+   "false_positive": 1,
+   "false_negative": 1,
+   "total": 20.947
+  },
+  {
+   "printed": "2026-11-16 21:43",
+   "page": "1e25db0c",
+   "folder": "runs_cprobe3",
+   "stage": "census-зонды",
+   "q_zero": 1,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 21.003
+  },
+  {
+   "printed": "2026-11-16 22:42",
+   "page": "780278f4",
+   "folder": "runs_cprobe4",
+   "stage": "census-зонды",
+   "q_zero": 1,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 20.677
+  },
+  {
+   "printed": "2026-11-16 23:41",
+   "page": "577fefdb",
+   "folder": "runs_cprobe5",
+   "stage": "census-зонды",
+   "q_zero": 1,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 21.164
+  },
+  {
+   "printed": "2026-11-17 00:38",
+   "page": "76845851",
+   "folder": "runs_cprobe6",
+   "stage": "census-зонды",
+   "q_zero": 1,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 20.826
+  },
+  {
+   "printed": "2026-11-17 01:39",
+   "page": "dc2f42b1",
+   "folder": "runs_cprobe7",
+   "stage": "census-зонды",
+   "q_zero": 1,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 20.706
+  },
+  {
+   "printed": "2026-11-17 02:46",
+   "page": "abceb01f",
+   "folder": "runs_cprobe8",
+   "stage": "census-зонды",
+   "q_zero": 2,
+   "false_positive": 2,
+   "false_negative": 0,
+   "total": 20.269
+  },
+  {
+   "printed": "2026-11-17 07:28",
+   "page": "5e1deb6a",
+   "folder": "runs_kb1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 23.822
+  },
+  {
+   "printed": "2026-11-17 08:26",
+   "page": "fbf3a7b6",
+   "folder": "runs_kb45_1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 1,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 22.855
+  },
+  {
+   "printed": "2026-11-17 08:59",
+   "page": "574bc238",
+   "folder": "runs_kb47_1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 2,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 22.638
+  },
+  {
+   "printed": "2026-11-17 09:44",
+   "page": "b21974d3",
+   "folder": "runs_kb48_1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 23.415
+  },
+  {
+   "printed": "2026-11-17 10:40",
+   "page": "3c99b459",
+   "folder": "runs_kb48_2",
+   "stage": "память сценариев (KB)",
+   "q_zero": 1,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 23.294
+  },
+  {
+   "printed": "2026-11-17 11:50",
+   "page": "78c245cd",
+   "folder": "runs_kb49_x1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 23.929
+  },
+  {
+   "printed": "2026-11-17 13:34",
+   "page": "580bfc50",
+   "folder": "runs_kb50_x3",
+   "stage": "память сценариев (KB)",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 24.478
+  },
+  {
+   "printed": "2026-11-17 14:45",
+   "page": "28e22cb3",
+   "folder": "runs_kb51_x1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 24.592
+  },
+  {
+   "printed": "2026-11-17 16:21",
+   "page": "5e8e8699",
+   "folder": "runs_kb53_x1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 1,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 23.165
+  },
+  {
+   "printed": "2026-11-17 23:30",
+   "page": "8d1d4b20",
+   "folder": "runs_kb55_x1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 1,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 23.857
+  },
+  {
+   "printed": "2026-11-18 10:34",
+   "page": "bdc5653a",
+   "folder": "runs_kb56_1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 24.614
+  },
+  {
+   "printed": "2026-11-18 11:22",
+   "page": "9615c866",
+   "folder": "runs_kb57_1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 24.471
+  },
+  {
+   "printed": "2026-11-18 12:52",
+   "page": "c6e78760",
+   "folder": "runs_kb58_x1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 24.745
+  },
+  {
+   "printed": "2026-11-19 13:32",
+   "page": "e34774c3",
+   "folder": "runs_kb59_x1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 24.523
+  },
+  {
+   "printed": "2026-11-20 20:01",
+   "page": "7e0013fd",
+   "folder": "runs_kb60_1",
+   "stage": "память сценариев (KB)",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 24.946
+  },
+  {
+   "printed": "2026-11-25 17:36",
+   "page": "1f9668d0",
+   "folder": "runs_v63_1f9668d0",
+   "stage": "v63: общая политика",
+   "q_zero": 1,
+   "false_positive": 1,
+   "false_negative": 0,
+   "total": 23.178
+  },
+  {
+   "printed": "2026-11-25 18:56",
+   "page": "d615c5f5",
+   "folder": "runs_v63_d615c5f5",
+   "stage": "v63: общая политика",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 24.187
+  },
+  {
+   "printed": "2026-11-26 02:23",
+   "page": "00982471",
+   "folder": "runs_v63_00982471",
+   "stage": "v63: общая политика",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 24.881
+  },
+  {
+   "printed": "2026-11-26 12:46",
+   "page": "8953c237",
+   "folder": "runs_v63_8953c237",
+   "stage": "v63: общая политика",
+   "q_zero": 0,
+   "false_positive": 0,
+   "false_negative": 0,
+   "total": 24.586
+  }
+ ],
+ "verdict_errors": {
+  "false_positive": 26,
+  "false_negative": 25,
+  "unknown": 158
+ },
+ "stages": {
+  "ранние версии (до v33)": {
+   "runs": 7,
+   "mean_q": 0.33472107142857144,
+   "mean_e": 0.9905960714285714,
+   "mean_total": 13.379842857142856
+  },
+  "v33": {
+   "runs": 11,
+   "mean_q": 0.5071895454545454,
+   "mean_e": 0.9117870454545455,
+   "mean_total": 20.2111
+  },
+  "v33 + отчет/пивоты": {
+   "runs": 8,
+   "mean_q": 0.5805309375,
+   "mean_e": 0.9886375,
+   "mean_total": 23.1028375
+  },
+  "census-зонды": {
+   "runs": 8,
+   "mean_q": 0.5304465625,
+   "mean_e": 0.9595859375,
+   "mean_total": 20.92715
+  },
+  "память сценариев (KB)": {
+   "runs": 15,
+   "mean_q": 0.5998618333333333,
+   "mean_e": 0.9931076666666667,
+   "mean_total": 23.95614
+  },
+  "v63: общая политика": {
+   "runs": 4,
+   "mean_q": 0.60668125,
+   "mean_e": 0.99431875,
+   "mean_total": 24.20805
+  }
+ },
+ "policy": {
+  "cv": [
+   {
+    "alpha": 5.0,
+    "pair_accuracy": 0.799,
+    "pairs": 2382,
+    "regret": 0.0148,
+    "random_regret": 0.0466,
+    "built_report_matched": "67/213",
+    "built_report_q": 0.5975,
+    "built_minus_mean_submitted": 0.0122
+   },
+   {
+    "alpha": 20.0,
+    "pair_accuracy": 0.795,
+    "pairs": 2382,
+    "regret": 0.0155,
+    "random_regret": 0.0466,
+    "built_report_matched": "67/213",
+    "built_report_q": 0.5975,
+    "built_minus_mean_submitted": 0.0122
+   },
+   {
+    "alpha": 50.0,
+    "pair_accuracy": 0.798,
+    "pairs": 2382,
+    "regret": 0.0153,
+    "random_regret": 0.0466,
+    "built_report_matched": "67/213",
+    "built_report_q": 0.5975,
+    "built_minus_mean_submitted": 0.0122
+   }
+  ],
+  "chosen_alpha": 5.0,
+  "tasks": 1291,
+  "positive": 24,
+  "weights": 55
+ },
+ "v63_ceiling": [
+  {
+   "page": "1f9668d0",
+   "total": 23.178,
+   "best_seen": 26.012
+  },
+  {
+   "page": "d615c5f5",
+   "total": 24.187,
+   "best_seen": 25.931
+  },
+  {
+   "page": "00982471",
+   "total": 24.881,
+   "best_seen": 26.194
+  },
+  {
+   "page": "8953c237",
+   "total": 24.586,
+   "best_seen": 26.054
+  }
+ ],
+ "intermediate_reward": {
+  "tasks": 2996,
+  "pearson_r": 0.184,
+  "tasks_with_any_positive_reward": 2546
+ }
+}

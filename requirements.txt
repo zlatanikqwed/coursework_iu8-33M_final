@@ -1,0 +1,11 @@
+# Versions the final runs were made with (Python 3.14, Windows). pyproject.toml holds the ranges.
+googleapis-common-protos==1.75.2
+grpcio==1.83.1
+grpcio-status==1.83.1
+loguru==0.7.3
+numpy==2.5.5
+openai==2.54.0
+protobuf==7.36.0
+pydantic==2.13.5
+pydantic-settings==2.15.0
+truststore==0.10.4
